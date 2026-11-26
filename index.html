@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAS MOBILE LUXURY | Akola's Premier Smartphone Lounge & Lab</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dark: {
+                            950: '#030712',
+                            900: '#0a0f1d',
+                            800: '#111827',
+                            700: '#1f2937'
+                        },
+                        gold: {
+                            300: '#fde047',
+                            400: '#facc15',
+                            500: '#eab308',
+                            600: '#ca8a04'
+                        },
+                        accent: {
+                            blue: '#38bdf8',
+                            neon: '#22d3ee',
+                            purple: '#a855f7'
+                        }
+                    },
+                    animation: {
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                        'shimmer': 'shimmer 2.5s linear infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 3s ease-in-out infinite alternate'
+                    },
+                    keyframes: {
+                        shimmer: {
+                            '0%': { backgroundPosition: '-200% 0' },
+                            '100%': { backgroundPosition: '200% 0' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        },
+                        glow: {
+                            '0%': { filter: 'drop-shadow(0 0 15px rgba(56, 189, 248, 0.4))' },
+                            '100%': { filter: 'drop-shadow(0 0 30px rgba(234, 179, 8, 0.6))' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #030712;
+            color: #f8fafc;
+        }
+        .luxury-title {
+            font-family: 'Cinzel', serif;
+        }
+        .luxury-glass {
+            background: linear-gradient(135deg, rgba(255, 255, 255, 0.05) 0%, rgba(255, 255, 255, 0.01) 100%);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .gold-border {
+            border: 1px solid rgba(234, 179, 8, 0.3);
+            box-shadow: 0 0 25px rgba(234, 179, 8, 0.1);
+        }
+        .luxury-card-hover {
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .luxury-card-hover:hover {
+            transform: translateY(-6px) scale(1.01);
+            border-color: rgba(56, 189, 248, 0.5);
+            box-shadow: 0 20px 40px -15px rgba(56, 189, 248, 0.25);
+        }
+        .text-gold-gradient {
+            background: linear-gradient(135deg, #fef08a 0%, #eab308 50%, #ca8a04 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .text-neon-gradient {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #c084fc 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Custom scrollbar */
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #030712; }
+        ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
+    </style>
+</head>
+<body class="selection:bg-amber-400 selection:text-black overflow-x-hidden">
+
+    <!-- Ambient Glowing Orbs in Background -->
+    <div class="fixed top-0 left-1/4 w-96 h-96 bg-blue-600/10 rounded-full blur-3xl pointer-events-none -z-10 animate-pulse-slow"></div>
+    <div class="fixed bottom-1/4 right-10 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl pointer-events-none -z-10 animate-pulse-slow"></div>
+
+    <!-- Luxury Top Announcement Bar -->
+    <div class="bg-gradient-to-r from-amber-950 via-slate-900 to-amber-950 border-b border-amber-500/20 text-white text-[11px] sm:text-xs py-2.5 px-4 text-center font-medium tracking-wider flex flex-wrap justify-center items-center gap-2">
+        <span class="inline-flex items-center gap-1.5 bg-amber-400/20 text-amber-300 border border-amber-400/40 text-[9px] uppercase font-black px-2.5 py-0.5 rounded-full">
+            <i class="fa-solid fa-crown text-[10px]"></i> AKOLA LUXURY RETAIL
+        </span>
+        <span class="text-slate-300">Vidarbha's Most Trusted Store • 230K+ Community • Certified Apple, Samsung & Nothing</span>
+        <a href="tel:9021072590" class="text-amber-400 font-extrabold hover:underline ml-2 flex items-center gap-1">
+            <i class="fa-solid fa-phone-volume text-[11px]"></i> +91 90210 72590
+        </a>
+    </div>
+
+    <!-- Luxury Navigation -->
+    <nav class="sticky top-0 z-50 luxury-glass border-b border-slate-800/80">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Brand Identity -->
+                <div class="flex items-center gap-3">
+                    <div class="relative w-12 h-12 rounded-2xl bg-gradient-to-br from-amber-400 via-yellow-500 to-amber-700 p-0.5 flex items-center justify-center shadow-lg shadow-amber-500/20">
+                        <div class="w-full h-full bg-slate-950 rounded-2xl flex items-center justify-center">
+                            <span class="luxury-title text-2xl font-black text-amber-400">D</span>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-2xl font-black tracking-tight text-white luxury-title">DAS <span class="text-amber-400">MOBILE</span></span>
+                            <span class="bg-gradient-to-r from-amber-500/20 to-yellow-500/10 text-amber-300 border border-amber-500/30 text-[9px] font-black uppercase px-2 py-0.5 rounded-md">
+                                Akola Flagship
+                            </span>
+                        </div>
+                        <p class="text-[11px] text-slate-400 font-medium">Das Sales & Services • Gandhi Rd & Kala Chabutra</p>
+                    </div>
+                </div>
+
+                <!-- Desktop Nav -->
+                <div class="hidden xl:flex items-center space-x-6 font-semibold text-slate-300 text-xs tracking-wider uppercase">
+                    <a href="#stores" class="hover:text-amber-400 transition flex items-center gap-1"><i class="fa-solid fa-store text-amber-400"></i> Store Tour</a>
+                    <a href="#inventory" class="hover:text-amber-400 transition">Smartphones</a>
+                    <a href="#aimatch" class="hover:text-amber-400 transition text-sky-400 flex items-center gap-1"><i class="fa-solid fa-wand-magic-sparkles"></i> AI Finder</a>
+                    <a href="#repair" class="hover:text-amber-400 transition">Repair Lab</a>
+                    <a href="#exchange" class="hover:text-amber-400 transition">Exchange</a>
+                    <a href="#emi" class="hover:text-amber-400 transition">EMI Calc</a>
+                    <a href="#reels" class="hover:text-amber-400 transition text-pink-400 flex items-center gap-1"><i class="fa-brands fa-instagram"></i> 230K Social</a>
+                </div>
+
+                <!-- VIP WhatsApp CTA -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/919021072590?text=Namaste%20Das%20Mobile%20Akola,%20I%20am%20looking%20for%20a%20VIP%20Deal%20on%20Mobile/Repair" target="_blank"
+                       class="relative group overflow-hidden rounded-xl p-[1px] font-bold text-xs">
+                        <span class="absolute inset-0 bg-gradient-to-r from-emerald-500 via-teal-400 to-green-500 rounded-xl animate-shimmer"></span>
+                        <span class="relative px-4 py-2.5 rounded-xl bg-slate-950 flex items-center gap-2 group-hover:bg-opacity-80 transition text-emerald-300">
+                            <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
+                            <span class="hidden sm:inline tracking-wider uppercase font-extrabold">VIP WhatsApp</span>
+                        </span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </nav>
+
+    <!-- Luxury Hero Section -->
+    <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-32 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Left Hero Content -->
+                <div class="lg:col-span-7 space-y-6">
+                    
+                    <!-- 230K Social Proof Glow Badge -->
+                    <div class="inline-flex items-center gap-3 luxury-glass border border-amber-500/30 px-4 py-2 rounded-full text-xs font-bold shadow-lg shadow-amber-500/10">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-ping"></span>
+                        <i class="fa-brands fa-instagram text-pink-500 text-sm"></i>
+                        <span class="text-slate-200">
+                            <strong class="text-amber-300">230,000+ Followers</strong> Trust Das Mobile in Akola
+                        </span>
+                    </div>
+
+                    <h1 class="text-4xl sm:text-6xl font-black leading-tight tracking-tight">
+                        Experience Mobile Luxury. <br>
+                        <span class="text-gold-gradient">The #1 Tech Lounge</span> <br>
+                        <span class="text-neon-gradient">in Akola, Maharashtra.</span>
+                    </h1>
+
+                    <p class="text-slate-300 text-sm sm:text-base max-w-xl leading-relaxed">
+                        Authorized retailer for Samsung, Apple, Nothing, Vivo & OPPO. Certified pre-owned flagships with 6-month warranty, live 30-minute motherboard/screen repair, and instant 0% EMI.
+                    </p>
+
+                    <!-- CTAs -->
+                    <div class="flex flex-wrap gap-4 pt-3">
+                        <a href="#inventory" class="px-7 py-3.5 bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-400 hover:to-yellow-500 text-slate-950 font-black rounded-xl text-xs uppercase tracking-wider shadow-xl shadow-amber-500/20 transition transform active:scale-95 flex items-center gap-2">
+                            <i class="fa-solid fa-bolt"></i> View Today's Hot Deals
+                        </a>
+                        <a href="#repair" class="px-7 py-3.5 luxury-glass hover:bg-slate-800/80 border border-slate-700 text-white font-bold rounded-xl text-xs uppercase tracking-wider transition flex items-center gap-2">
+                            <i class="fa-solid fa-microchip text-sky-400"></i> Instant Repair Quote
+                        </a>
+                        <a href="#stores" class="px-5 py-3.5 luxury-glass hover:border-amber-400 text-amber-300 font-bold rounded-xl text-xs uppercase tracking-wider transition flex items-center gap-2">
+                            <i class="fa-solid fa-location-dot"></i> Visit 2 Stores
+                        </a>
+                    </div>
+
+                    <!-- Metrics Grid -->
+                    <div class="grid grid-cols-3 gap-4 pt-8 border-t border-slate-800/80">
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-black text-amber-400">2 Stores</p>
+                            <p class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Gandhi Rd & Baid Pura</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-black text-sky-400">30 Min</p>
+                            <p class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Express Screen Fix</p>
+                        </div>
+                        <div>
+                            <p class="text-2xl sm:text-3xl font-black text-emerald-400">₹0 Down</p>
+                            <p class="text-[11px] text-slate-400 uppercase tracking-wider font-semibold">Bajaj & Card EMI</p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Right Hero: 3D Holographic Founder & Store Card -->
+                <div class="lg:col-span-5">
+                    <div class="relative luxury-glass rounded-3xl p-6 sm:p-7 gold-border animate-float">
+                        
+                        <!-- Top Floating Tag -->
+                        <div class="flex justify-between items-center pb-4 border-b border-slate-800">
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-tr from-pink-600 via-amber-500 to-purple-600 p-0.5">
+                                    <div class="w-full h-full bg-slate-950 rounded-xl flex items-center justify-center">
+                                        <i class="fa-solid fa-crown text-amber-400 text-lg"></i>
+                                    </div>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-white text-sm flex items-center gap-1.5">
+                                        Das Sales & Services
+                                        <i class="fa-solid fa-circle-check text-sky-400 text-xs"></i>
+                                    </h4>
+                                    <p class="text-[11px] text-amber-300/90 font-medium">@das_mobile_akola Official</p>
+                                </div>
+                            </div>
+                            <span class="bg-red-500/20 text-red-400 border border-red-500/30 text-[9px] font-black uppercase px-2.5 py-1 rounded-full animate-pulse">
+                                ● Open Today
+                            </span>
+                        </div>
+
+                        <!-- Stats Box -->
+                        <div class="grid grid-cols-2 gap-3 my-5 text-center">
+                            <div class="bg-slate-900/90 p-3.5 rounded-2xl border border-slate-800">
+                                <p class="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Founder Channel</p>
+                                <p class="text-xl font-black text-amber-400 mt-0.5">165,000+</p>
+                                <p class="text-[10px] text-slate-500">Instagram Followers</p>
+                            </div>
+                            <div class="bg-slate-900/90 p-3.5 rounded-2xl border border-slate-800">
+                                <p class="text-[10px] text-slate-400 uppercase font-bold tracking-wider">Store Page</p>
+                                <p class="text-xl font-black text-sky-400 mt-0.5">65,000+</p>
+                                <p class="text-[10px] text-slate-500">Daily Offer Views</p>
+                            </div>
+                        </div>
+
+                        <!-- Storefront Spotlight Banner -->
+                        <div class="relative rounded-2xl overflow-hidden border border-slate-700/80 group">
+                            <!-- Visual Store Simulation Card with High Tech Glow -->
+                            <div class="h-44 bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 flex flex-col justify-end p-4 relative">
+                                <div class="absolute inset-0 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:16px_16px] opacity-20"></div>
+                                <div class="absolute top-3 right-3 bg-black/60 backdrop-blur-md px-2.5 py-1 rounded-lg border border-amber-400/40 text-[10px] text-amber-300 font-bold">
+                                    <i class="fa-solid fa-camera mr-1"></i> Gandhi Road Store
+                                </div>
+                                <div class="relative z-10">
+                                    <span class="text-[10px] uppercase font-black text-sky-400 tracking-wider">Live In Akola</span>
+                                    <h5 class="text-sm font-black text-white">Full Experience Center & Service Lab</h5>
+                                    <p class="text-[10px] text-slate-300">Gandhi Road (Near Bus Stand) • Open till 9:30 PM</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 1-Click WhatsApp Direct Inquire -->
+                        <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20I%20am%20chatting%20from%20your%20website%20to%20get%20today%27s%20best%20deal!" target="_blank"
+                           class="mt-4 w-full block text-center bg-gradient-to-r from-emerald-600 to-green-500 hover:from-emerald-500 hover:to-green-400 text-white font-black text-xs uppercase tracking-wider py-3 rounded-xl shadow-lg shadow-emerald-500/20 transition">
+                            <i class="fa-brands fa-whatsapp text-sm mr-1"></i> Connect on WhatsApp with Owner
+                        </a>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMIZED SECTION 1: Akola Physical Stores Showcase (Gandhi Road & Kala Chabutra) -->
+    <section id="stores" class="py-20 bg-slate-950 relative border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Two Physical Flagships</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Visit Our Akola Stores in Person</h2>
+                <p class="text-slate-400 text-xs sm:text-sm mt-2">Feel real demo units, get instant hands-on testing, and experience 100% genuine customer service.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- Store 1: Gandhi Road -->
+                <div class="luxury-glass rounded-3xl p-6 sm:p-8 luxury-card-hover border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <!-- Store Header -->
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="bg-amber-400/20 text-amber-300 border border-amber-400/30 text-[10px] font-black uppercase px-3 py-1 rounded-full">
+                                Flagship Store #1
+                            </span>
+                            <span class="text-emerald-400 text-xs font-bold flex items-center gap-1">
+                                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                                Open Daily till 9:30 PM
+                            </span>
+                        </div>
+
+                        <!-- Store Image & Visual Simulation -->
+                        <div class="h-48 rounded-2xl bg-gradient-to-tr from-slate-900 to-slate-800 border border-slate-700/80 mb-5 relative overflow-hidden flex items-center justify-center">
+                            <div class="absolute inset-0 bg-[radial-gradient(#eab308_1px,transparent_1px)] [background-size:20px_20px] opacity-15"></div>
+                            <div class="text-center p-4 relative z-10">
+                                <div class="w-14 h-14 mx-auto rounded-2xl bg-amber-500/20 text-amber-400 flex items-center justify-center text-2xl mb-2">
+                                    <i class="fa-solid fa-shop"></i>
+                                </div>
+                                <h4 class="font-extrabold text-white text-base">Gandhi Road / Ganesh Nagar</h4>
+                                <p class="text-slate-400 text-xs">Near Bus Stand, Gandhi Road, Akola – 444002</p>
+                            </div>
+                        </div>
+
+                        <!-- Highlights List -->
+                        <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> Apple, Samsung, Nothing & Vivo Flagship Demos</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> Certified Pre-Owned Buy & Sell Counter</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-amber-400"></i> Instant Bajaj Finserv & Card EMI On-Spot Approval</li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-800 flex gap-3">
+                        <a href="https://www.justdial.com/Akola/Das-Mobile-Sales-Service-Near-Bus-Stand-Ganesh-Nagar/9999PX724-X724-190812184326-B2I5_BZDET" target="_blank"
+                           class="flex-1 text-center bg-slate-900 hover:bg-slate-800 text-slate-200 text-xs font-bold py-2.5 rounded-xl border border-slate-700 transition">
+                            <i class="fa-solid fa-map-location-dot mr-1 text-amber-400"></i> Justdial Listing
+                        </a>
+                        <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20I%20am%20visiting%20the%20Gandhi%20Road%20branch" target="_blank"
+                           class="flex-1 text-center bg-amber-500 hover:bg-amber-400 text-slate-950 text-xs font-black py-2.5 rounded-xl transition">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> Message Branch
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Store 2: Kala Chabutra / Baid Pura -->
+                <div class="luxury-glass rounded-3xl p-6 sm:p-8 luxury-card-hover border border-slate-800 flex flex-col justify-between">
+                    <div>
+                        <!-- Store Header -->
+                        <div class="flex justify-between items-start mb-4">
+                            <span class="bg-sky-400/20 text-sky-300 border border-sky-400/30 text-[10px] font-black uppercase px-3 py-1 rounded-full">
+                                Sales & Lab Store #2
+                            </span>
+                            <span class="text-amber-400 text-xs font-bold">
+                                Hotline: +91 90210 72590
+                            </span>
+                        </div>
+
+                        <!-- Store Image & Visual Simulation -->
+                        <div class="h-48 rounded-2xl bg-gradient-to-tr from-slate-900 to-slate-800 border border-slate-700/80 mb-5 relative overflow-hidden flex items-center justify-center">
+                            <div class="absolute inset-0 bg-[radial-gradient(#38bdf8_1px,transparent_1px)] [background-size:20px_20px] opacity-15"></div>
+                            <div class="text-center p-4 relative z-10">
+                                <div class="w-14 h-14 mx-auto rounded-2xl bg-sky-500/20 text-sky-400 flex items-center justify-center text-2xl mb-2">
+                                    <i class="fa-solid fa-screwdriver-wrench"></i>
+                                </div>
+                                <h4 class="font-extrabold text-white text-base">Kala Chabutra / Baid Pura</h4>
+                                <p class="text-slate-400 text-xs">In front of Mahanagarpalika, Akola – 444001</p>
+                            </div>
+                        </div>
+
+                        <!-- Highlights List -->
+                        <ul class="space-y-2 text-xs text-slate-300 mb-6">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-sky-400"></i> Advanced IC & Motherboard Micro-Soldering Lab</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-sky-400"></i> 100% Original Display & Battery Replacement Center</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-circle-check text-sky-400"></i> Budget 5G Mobile Sales & Accessories Hub</li>
+                        </ul>
+                    </div>
+
+                    <div class="pt-4 border-t border-slate-800 flex gap-3">
+                        <a href="tel:9021072590"
+                           class="flex-1 text-center bg-slate-900 hover:bg-slate-800 text-slate-200 text-xs font-bold py-2.5 rounded-xl border border-slate-700 transition">
+                            <i class="fa-solid fa-phone mr-1 text-sky-400"></i> Direct Call
+                        </a>
+                        <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20I%20am%20visiting%20the%20Kala%20Chabutra%20branch" target="_blank"
+                           class="flex-1 text-center bg-sky-500 hover:bg-sky-400 text-slate-950 text-xs font-black py-2.5 rounded-xl transition">
+                            <i class="fa-brands fa-whatsapp mr-1"></i> Message Branch
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMIZED SECTION 2: AI Mobile Matchmaker (Brahmastra Feature for Leads) -->
+    <section id="aimatch" class="py-16 relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="luxury-glass rounded-3xl p-6 sm:p-10 border border-sky-500/40 shadow-2xl relative overflow-hidden">
+                <div class="absolute -right-10 -bottom-10 w-64 h-64 bg-sky-500/10 rounded-full blur-2xl pointer-events-none"></div>
+                
+                <div class="text-center max-w-xl mx-auto mb-8">
+                    <span class="inline-flex items-center gap-1.5 bg-sky-500/20 text-sky-300 border border-sky-500/40 text-[10px] uppercase font-black px-3 py-1 rounded-full">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i> AI Powered Matchmaker
+                    </span>
+                    <h3 class="text-2xl sm:text-3xl font-black text-white mt-2">Find Your Perfect Phone in 10 Seconds</h3>
+                    <p class="text-slate-400 text-xs mt-1">Select your budget & primary use to see the top recommended phone available at Das Mobile Akola.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 mb-1.5">What is your Budget?</label>
+                        <select id="aiBudget" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-amber-400">
+                            <option value="under15k">Under ₹15,000 (Best 5G Budget)</option>
+                            <option value="under25k">₹15,000 – ₹25,000 (Performance & Camera)</option>
+                            <option value="under45k">₹25,000 – ₹45,000 (Upper Midrange / Premium)</option>
+                            <option value="above50k">Above ₹50,000 (Ultra Flagship & iPhone)</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 mb-1.5">Primary Priority?</label>
+                        <select id="aiPriority" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-amber-400">
+                            <option value="camera">Professional Camera / Portraits (OPPO/Vivo/Apple)</option>
+                            <option value="gaming">Gaming & Speed (Snapdragon / MediaTek)</option>
+                            <option value="status">Design & Brand Value (iPhone / Samsung S / Nothing)</option>
+                            <option value="battery">Heavy Battery & Reliability</option>
+                        </select>
+                    </div>
+                </div>
+
+                <button onclick="calculateAiMatch()" class="w-full py-3 bg-gradient-to-r from-sky-500 via-blue-600 to-indigo-600 hover:from-sky-400 hover:to-blue-500 text-white font-black text-xs uppercase tracking-wider rounded-xl transition shadow-lg shadow-sky-500/20">
+                    ✨ Calculate Best Phone & WhatsApp Deal
+                </button>
+
+                <!-- Recommendation Output Card -->
+                <div id="aiResultCard" class="mt-6 p-4 rounded-2xl bg-slate-900/90 border border-sky-500/30 hidden">
+                    <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4">
+                        <div>
+                            <span class="text-[10px] text-sky-400 uppercase font-black">AI Recommended Match</span>
+                            <h4 id="aiPhoneName" class="text-lg font-black text-white mt-0.5">Nothing Phone (2a) / Vivo V40</h4>
+                            <p id="aiPhoneDesc" class="text-xs text-slate-400">Best in segment balance of studio camera and smooth battery.</p>
+                        </div>
+                        <a id="aiPhoneWa" href="#" target="_blank" class="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs rounded-xl transition flex items-center gap-1.5 flex-shrink-0">
+                            <i class="fa-brands fa-whatsapp text-sm"></i> Check In-Store Deal
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INVENTORY SHOWCASE -->
+    <section id="inventory" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between items-start md:items-end gap-4 mb-12">
+            <div>
+                <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Live In-Stock Preview</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-1">Curated Flagships & Certified Deals</h2>
+                <p class="text-slate-400 text-xs sm:text-sm mt-1">Ready for same-day handover at our Akola branches.</p>
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="flex flex-wrap gap-2 text-xs font-bold">
+                <button onclick="filterCategory('all')" class="cat-btn px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-black">All Deals</button>
+                <button onclick="filterCategory('flagship')" class="cat-btn px-4 py-2 rounded-xl luxury-glass text-slate-300 hover:text-white">Flagships</button>
+                <button onclick="filterCategory('preowned')" class="cat-btn px-4 py-2 rounded-xl luxury-glass text-slate-300 hover:text-white">Pre-Owned / Used</button>
+                <button onclick="filterCategory('budget')" class="cat-btn px-4 py-2 rounded-xl luxury-glass text-slate-300 hover:text-white">Budget 5G</button>
+            </div>
+        </div>
+
+        <!-- Phone Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            
+            <!-- Card 1 -->
+            <div class="phone-item flagship luxury-glass rounded-3xl p-6 border border-slate-800 luxury-card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-amber-400/20 text-amber-300 border border-amber-400/30 text-[9px] font-black uppercase px-2 py-0.5 rounded-md">Trending AI</span>
+                        <span class="text-slate-500 text-xs">New Box</span>
+                    </div>
+                    <div class="h-44 flex items-center justify-center bg-slate-900/60 rounded-2xl mb-4 border border-slate-800">
+                        <i class="fa-solid fa-mobile-screen text-6xl text-amber-400 animate-pulse-slow"></i>
+                    </div>
+                    <h3 class="font-black text-white text-base">Samsung S24 Ultra</h3>
+                    <p class="text-xs text-slate-400 mt-1">Titanium Gray • Galaxy AI • 200MP Zoom</p>
+                    <div class="mt-4 flex flex-wrap items-baseline justify-between gap-2">
+                        <span class="text-sm font-black text-amber-400">Special Akola Deal</span>
+                        <span class="text-xs text-emerald-400 font-bold">EMI ₹4,999/mo</span>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-800">
+                    <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20what%20is%20today%27s%20best%20price%20for%20Samsung%20S24%20Ultra?" target="_blank"
+                       class="w-full block text-center bg-slate-900 hover:bg-amber-500 hover:text-slate-950 text-white font-bold text-xs py-2.5 rounded-xl border border-slate-700 transition">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> WhatsApp Price
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="phone-item preowned luxury-glass rounded-3xl p-6 border border-slate-800 luxury-card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 text-[9px] font-black uppercase px-2 py-0.5 rounded-md">Certified Pre-Owned</span>
+                        <span class="text-emerald-400 text-xs font-bold">6 Mo Warranty</span>
+                    </div>
+                    <div class="h-44 flex items-center justify-center bg-slate-900/60 rounded-2xl mb-4 border border-slate-800">
+                        <i class="fa-brands fa-apple text-6xl text-slate-200"></i>
+                    </div>
+                    <h3 class="font-black text-white text-base">Apple iPhone 14 Pro</h3>
+                    <p class="text-xs text-slate-400 mt-1">Deep Purple • Dynamic Island • 88%+ Battery</p>
+                    <div class="mt-4 flex items-baseline justify-between">
+                        <span class="text-base font-black text-sky-400">Best Value Deal</span>
+                        <span class="text-xs text-slate-500 line-through">₹1,29,900</span>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-800">
+                    <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20tell%20me%20pre-owned%20iPhone%2014%20Pro%20price" target="_blank"
+                       class="w-full block text-center bg-slate-900 hover:bg-sky-400 hover:text-slate-950 text-white font-bold text-xs py-2.5 rounded-xl border border-slate-700 transition">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> WhatsApp Price
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="phone-item flagship budget luxury-glass rounded-3xl p-6 border border-slate-800 luxury-card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-sky-400/20 text-sky-300 border border-sky-400/30 text-[9px] font-black uppercase px-2 py-0.5 rounded-md">Glyph LED</span>
+                        <span class="text-slate-500 text-xs">New In-Stock</span>
+                    </div>
+                    <div class="h-44 flex items-center justify-center bg-slate-900/60 rounded-2xl mb-4 border border-slate-800">
+                        <i class="fa-solid fa-microchip text-6xl text-sky-400"></i>
+                    </div>
+                    <h3 class="font-black text-white text-base">Nothing Phone (2a)</h3>
+                    <p class="text-xs text-slate-400 mt-1">Black / White • Dimensity 7200 Pro • 50MP</p>
+                    <div class="mt-4 flex items-baseline justify-between">
+                        <span class="text-base font-black text-amber-400">Exclusive Offers</span>
+                        <span class="text-xs text-emerald-400 font-bold">0% Downpayment</span>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-800">
+                    <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20what%20are%20the%20offers%20on%20Nothing%20Phone%202a?" target="_blank"
+                       class="w-full block text-center bg-slate-900 hover:bg-amber-500 hover:text-slate-950 text-white font-bold text-xs py-2.5 rounded-xl border border-slate-700 transition">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> WhatsApp Price
+                    </a>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="phone-item budget luxury-glass rounded-3xl p-6 border border-slate-800 luxury-card-hover flex flex-col justify-between">
+                <div>
+                    <div class="flex justify-between items-center mb-3">
+                        <span class="bg-purple-500/20 text-purple-300 border border-purple-500/30 text-[9px] font-black uppercase px-2 py-0.5 rounded-md">Zeiss Optics</span>
+                        <span class="text-slate-500 text-xs">Vivo / OPPO</span>
+                    </div>
+                    <div class="h-44 flex items-center justify-center bg-slate-900/60 rounded-2xl mb-4 border border-slate-800">
+                        <i class="fa-solid fa-camera-retro text-6xl text-purple-400"></i>
+                    </div>
+                    <h3 class="font-black text-white text-base">Vivo V40 / OPPO Reno</h3>
+                    <p class="text-xs text-slate-400 mt-1">Curved AMOLED • Aura Light • 80W Fast Charge</p>
+                    <div class="mt-4 flex items-baseline justify-between">
+                        <span class="text-base font-black text-sky-400">Free Gift Hamper</span>
+                        <span class="text-xs text-emerald-400 font-bold">Free TWS Buds</span>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-slate-800">
+                    <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20tell%20me%20offers%20on%20Vivo%20V40%20and%20gifts" target="_blank"
+                       class="w-full block text-center bg-slate-900 hover:bg-purple-500 hover:text-white text-white font-bold text-xs py-2.5 rounded-xl border border-slate-700 transition">
+                        <i class="fa-brands fa-whatsapp text-emerald-400 mr-1"></i> WhatsApp Price
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- REPAIR & EXCHANGE LAB -->
+    <section id="repair" class="py-20 bg-slate-950 relative border-y border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-sky-400 font-bold text-xs uppercase tracking-widest">Certified Technical Lab</span>
+                <h2 class="text-3xl sm:text-4xl font-black text-white mt-2">Instant Repair Cost Estimator</h2>
+                <p class="text-slate-400 text-xs sm:text-sm mt-2">Micro-soldering, authentic screens, and 30-minute fast turnaround at Kala Chabutra & Gandhi Road.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+                
+                <!-- Repair Form -->
+                <div class="lg:col-span-7 luxury-glass rounded-3xl p-6 sm:p-8 border border-slate-800">
+                    <form id="repairForm" onsubmit="calculateRepair(event)" class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1">Select Phone Brand</label>
+                                <select id="repairBrand" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-amber-400">
+                                    <option value="Samsung">Samsung</option>
+                                    <option value="Apple iPhone">Apple iPhone</option>
+                                    <option value="OPPO">OPPO</option>
+                                    <option value="Vivo">Vivo</option>
+                                    <option value="Nothing">Nothing Phone</option>
+                                    <option value="OnePlus / Xiaomi / Realme">OnePlus / Xiaomi / Realme</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-300 mb-1">Model Name</label>
+                                <input type="text" id="repairModel" placeholder="e.g. iPhone 13 / Galaxy A54" required class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-amber-400">
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-xs font-bold text-slate-300 mb-1">Problem / Required Service</label>
+                            <select id="repairIssue" class="w-full bg-slate-900 border border-slate-700 rounded-xl px-4 py-2.5 text-xs text-white focus:outline-none focus:border-amber-400">
+                                <option value="Broken Display / Touch Glass">Broken Display / Touch Glass (Original Quality)</option>
+                                <option value="Battery Health Draining">Battery Replacement (100% Health)</option>
+                                <option value="Charging Port / Mic / Speaker">Charging Port / Speaker / Mic</option>
+                                <option value="Back Glass Crack">Back Glass / Housing Replacement</option>
+                                <option value="Dead Phone / Motherboard IC">Dead Phone / Motherboard Level Repair</option>
+                                <option value="Camera Lens / Blurry Camera">Camera Lens / Sensor Replacement</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-black py-3 px-6 rounded-xl text-xs uppercase tracking-wider transition shadow-lg shadow-sky-500/20">
+                            ⚡ Send Repair Details to Das Mobile WhatsApp
+                        </button>
+                    </form>
+
+                    <div class="grid grid-cols-3 gap-3 mt-6 pt-6 border-t border-slate-800 text-center text-xs text-slate-400">
+                        <div><i class="fa-solid fa-stopwatch text-amber-400 block mb-1 text-base"></i> 30-Min Express</div>
+                        <div><i class="fa-solid fa-shield-halved text-emerald-400 block mb-1 text-base"></i> Warranty Included</div>
+                        <div><i class="fa-solid fa-lock text-sky-400 block mb-1 text-base"></i> 100% Data Confidential</div>
+                    </div>
+                </div>
+
+                <!-- Instant Exchange Calculator -->
+                <div id="exchange" class="lg:col-span-5 luxury-glass rounded-3xl p-6 sm:p-8 gold-border">
+                    <span class="text-amber-400 text-xs font-black uppercase tracking-wider flex items-center gap-1.5">
+                        <i class="fa-solid fa-hand-holding-dollar"></i> Spot Cash Exchange
+                    </span>
+                    <h3 class="text-2xl font-black text-white mt-1">Upgrade or Sell Your Old Phone</h3>
+                    <p class="text-slate-400 text-xs mt-1 mb-6">Get maximum valuation in Akola. Bring any smartphone in working or cracked condition.</p>
+
+                    <div class="space-y-3 text-xs">
+                        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-amber-400 font-bold">1. Walk In:</span> Bring your device to Gandhi Rd or Kala Chabutra.
+                        </div>
+                        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-sky-400 font-bold">2. 5-Min Diagnostic:</span> Instant verification by senior technician.
+                        </div>
+                        <div class="bg-slate-900/80 p-3.5 rounded-xl border border-slate-800">
+                            <span class="text-emerald-400 font-bold">3. Spot Handover:</span> Instant Cash or adjust in new phone price.
+                        </div>
+                    </div>
+
+                    <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20I%20want%20to%20know%20the%20exchange%20value%20for%20my%20old%20phone" target="_blank"
+                       class="mt-6 w-full block text-center bg-gradient-to-r from-amber-500 to-yellow-600 hover:from-amber-400 hover:to-yellow-500 text-slate-950 font-black py-3 rounded-xl text-xs uppercase tracking-wider transition">
+                        <i class="fa-brands fa-whatsapp mr-1 text-sm"></i> Inquire Exchange Value Now
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- EMI CALCULATOR -->
+    <section id="emi" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-10">
+            <span class="text-amber-400 font-bold text-xs uppercase tracking-widest">Financial Ease</span>
+            <h2 class="text-3xl font-black text-white mt-1">Akola Easy EMI Calculator</h2>
+            <p class="text-slate-400 text-xs mt-1">Calculate your monthly budget for Bajaj Finserv, IDFC, TVS Credit, or HDFC cards.</p>
+        </div>
+
+        <div class="luxury-glass rounded-3xl p-6 sm:p-8 border border-slate-800">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-slate-300 mb-2">
+                            <span>Phone Price</span>
+                            <span id="priceVal" class="text-amber-400 font-black">₹35,000</span>
+                        </div>
+                        <input type="range" id="priceRange" min="8000" max="150000" step="1000" value="35000" oninput="updateEmi()" class="w-full accent-amber-400 cursor-pointer">
+                    </div>
+
+                    <div>
+                        <div class="flex justify-between text-xs font-bold text-slate-300 mb-2">
+                            <span>Down Payment</span>
+                            <span id="downVal" class="text-sky-400 font-black">₹5,000</span>
+                        </div>
+                        <input type="range" id="downRange" min="0" max="75000" step="1000" value="5000" oninput="updateEmi()" class="w-full accent-sky-400 cursor-pointer">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-bold text-slate-300 mb-2">Tenure</label>
+                        <div class="grid grid-cols-3 gap-2">
+                            <button type="button" onclick="setTenure(6)" class="tenure-btn py-2 text-xs font-bold rounded-xl luxury-glass border border-slate-700">6 Months</button>
+                            <button type="button" onclick="setTenure(9)" class="tenure-btn py-2 text-xs font-black rounded-xl bg-amber-500 text-slate-950">9 Months</button>
+                            <button type="button" onclick="setTenure(12)" class="tenure-btn py-2 text-xs font-bold rounded-xl luxury-glass border border-slate-700">12 Months</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-amber-500/20 via-slate-900 to-slate-900 p-6 rounded-2xl border border-amber-500/30 text-center">
+                    <p class="text-[10px] text-amber-300 uppercase font-black tracking-wider">Estimated Monthly EMI</p>
+                    <h3 id="emiResult" class="text-4xl font-black text-white mt-1">₹3,333<span class="text-xs font-normal text-slate-400">/mo</span></h3>
+                    <p class="text-[11px] text-slate-400 mt-2">Zero-interest card schemes and instant KYC available in-store.</p>
+                    <a id="emiWhatsApp" href="#" target="_blank" class="mt-5 w-full block bg-amber-400 hover:bg-amber-300 text-slate-950 font-black py-2.5 rounded-xl text-xs uppercase tracking-wider transition">
+                        Pre-Book on EMI via WhatsApp
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CUSTOMIZED SECTION 3: Viral Reels & Social Community Hub -->
+    <section id="reels" class="py-16 bg-slate-950 border-t border-slate-800 text-center">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="text-pink-500 font-bold text-xs uppercase tracking-widest">Akola's Viral Sensation</span>
+            <h2 class="text-3xl font-black text-white mt-1">Follow Our 230,000+ Community Online</h2>
+            <p class="text-slate-400 text-xs sm:text-sm mt-1 max-w-xl mx-auto">Watch live phone unboxings, daily festival discounts, and customer giveaway moments.</p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 mt-10">
+                
+                <a href="https://www.instagram.com/das_mobile_akola/?hl=en" target="_blank" class="luxury-glass rounded-2xl p-5 border border-pink-500/30 hover:border-pink-500 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-pink-500/20 text-pink-400 flex items-center justify-center mx-auto text-2xl mb-3 group-hover:scale-110 transition">
+                        <i class="fa-brands fa-instagram"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">@das_mobile_akola</h4>
+                    <p class="text-xs text-pink-400 font-bold mt-1">65,000+ Followers</p>
+                    <p class="text-[11px] text-slate-400 mt-2">Daily reel updates, festive unboxing offers & stock arrivals.</p>
+                </a>
+
+                <a href="https://www.instagram.com/das_mobile_akola/?hl=en" target="_blank" class="luxury-glass rounded-2xl p-5 border border-amber-500/30 hover:border-amber-400 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-amber-500/20 text-amber-400 flex items-center justify-center mx-auto text-2xl mb-3 group-hover:scale-110 transition">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Founder Channel</h4>
+                    <p class="text-xs text-amber-400 font-bold mt-1">165,000+ Followers</p>
+                    <p class="text-[11px] text-slate-400 mt-2">Vidarbha's largest mobile entrepreneur & tech community.</p>
+                </a>
+
+                <a href="https://www.facebook.com/dassalesandservices/" target="_blank" class="luxury-glass rounded-2xl p-5 border border-blue-500/30 hover:border-blue-400 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-blue-500/20 text-blue-400 flex items-center justify-center mx-auto text-2xl mb-3 group-hover:scale-110 transition">
+                        <i class="fa-brands fa-facebook"></i>
+                    </div>
+                    <h4 class="font-bold text-white text-sm">Das Sales & Services</h4>
+                    <p class="text-xs text-blue-400 font-bold mt-1">Facebook Community</p>
+                    <p class="text-[11px] text-slate-400 mt-2">Official business page, customer reviews & Akola updates.</p>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-black py-10 border-t border-slate-900 text-center text-xs text-slate-500">
+        <div class="max-w-7xl mx-auto px-4 space-y-3">
+            <p class="text-white font-extrabold text-sm tracking-wider luxury-title">DAS MOBILE • DAS SALES & SERVICES</p>
+            <p>Branch 1: Near Bus Stand, Gandhi Road, Ganesh Nagar, Akola (444002)</p>
+            <p>Branch 2: In Front of Mahanagarpalika, Kala Chabutra, Baid Pura, Akola (444001) • Phone: +91 90210 72590</p>
+            <p class="text-slate-600 text-[10px] pt-4">Demo Masterpiece Created for Das Mobile Akola Digital Dominance.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Glow Button -->
+    <a href="https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20I%20am%20chatting%20from%20your%20luxury%20website" target="_blank"
+       class="fixed bottom-6 right-6 z-50 w-14 h-14 rounded-full bg-gradient-to-r from-emerald-500 to-green-500 text-white flex items-center justify-center shadow-2xl shadow-emerald-500/40 hover:scale-110 active:scale-95 transition transform">
+        <i class="fa-brands fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- SCRIPTS -->
+    <script>
+        // AI Matchmaker
+        function calculateAiMatch() {
+            const budget = document.getElementById('aiBudget').value;
+            const priority = document.getElementById('aiPriority').value;
+            const card = document.getElementById('aiResultCard');
+            const nameEl = document.getElementById('aiPhoneName');
+            const descEl = document.getElementById('aiPhoneDesc');
+            const waEl = document.getElementById('aiPhoneWa');
+
+            let phone = "Vivo V40 5G / Nothing Phone (2a)";
+            let desc = "Top tier camera and premium glass finish.";
+
+            if (budget === 'above50k') {
+                phone = "Apple iPhone 15 Pro / Samsung Galaxy S24 Ultra";
+                desc = "Titanium design, flagship processor and maximum resale value in Akola.";
+            } else if (budget === 'under15k') {
+                phone = "Moto G64 5G / Realme 12x 5G";
+                desc = "Huge battery, fast 5G connectivity, and smooth everyday performance.";
+            } else if (priority === 'gaming') {
+                phone = "iQOO Z9 Turbo / POCO X6 Pro 5G";
+                desc = "Ultra-fast liquid cooling, AnTuTu 1.4M+ performance, and 120Hz AMOLED.";
+            } else if (priority === 'camera') {
+                phone = "Vivo V40 (Zeiss Studio Camera) / OPPO Reno 12";
+                desc = "Studio portrait lighting, AI photo erase, and slim 3D curved screen.";
+            }
+
+            nameEl.innerText = phone;
+            descEl.innerText = desc;
+            waEl.href = `https://wa.me/919021072590?text=Hi%20Das%20Mobile,%20AI%20suggested%20me%20${encodeURIComponent(phone)}%20at%20your%20Akola%20store.%20Please%20tell%20me%20price%20and%20offers!`;
+            
+            card.classList.remove('hidden');
+        }
+
+        // Category Filter
+        function filterCategory(cat) {
+            const items = document.querySelectorAll('.phone-item');
+            const btns = document.querySelectorAll('.cat-btn');
+            
+            btns.forEach(btn => {
+                btn.className = 'cat-btn px-4 py-2 rounded-xl luxury-glass text-slate-300 hover:text-white font-bold';
+            });
+            event.target.className = 'cat-btn px-4 py-2 rounded-xl bg-amber-500 text-slate-950 font-black';
+
+            items.forEach(item => {
+                if(cat === 'all' || item.classList.contains(cat)) {
+                    item.style.display = 'flex';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Repair Form Submission
+        function calculateRepair(e) {
+            e.preventDefault();
+            const brand = document.getElementById('repairBrand').value;
+            const model = document.getElementById('repairModel').value;
+            const issue = document.getElementById('repairIssue').value;
+            const msg = `Hi Das Mobile Akola, I need a repair estimate:%0A- Brand: ${brand}%0A- Model: ${model}%0A- Problem: ${issue}%0APlease let me know the estimated cost & repair time!`;
+            window.open(`https://wa.me/919021072590?text=${msg}`, '_blank');
+        }
+
+        // EMI Calculator
+        let currentTenure = 9;
+        function setTenure(months) {
+            currentTenure = months;
+            document.querySelectorAll('.tenure-btn').forEach(btn => {
+                btn.className = 'tenure-btn py-2 text-xs font-bold rounded-xl luxury-glass border border-slate-700';
+            });
+            event.target.className = 'tenure-btn py-2 text-xs font-black rounded-xl bg-amber-500 text-slate-950';
+            updateEmi();
+        }
+
+        function updateEmi() {
+            const price = parseInt(document.getElementById('priceRange').value);
+            const down = parseInt(document.getElementById('downRange').value);
+            
+            document.getElementById('priceVal').innerText = '₹' + price.toLocaleString('en-IN');
+            document.getElementById('downVal').innerText = '₹' + down.toLocaleString('en-IN');
+            
+            const loanAmount = Math.max(0, price - down);
+            const emi = Math.round(loanAmount / currentTenure);
+            
+            document.getElementById('emiResult').innerHTML = `₹${emi.toLocaleString('en-IN')}<span class="text-xs font-normal text-slate-400">/mo</span>`;
+            
+            const emiMsg = `Hi Das Mobile, I am interested in Phone Finance / EMI:%0A- Phone Value: ₹${price}%0A- Downpayment: ₹${down}%0A- Tenure: ${currentTenure} Months (Est. EMI: ₹${emi}/mo)%0APlease confirm available zero-interest finance schemes!`;
+            document.getElementById('emiWhatsApp').href = `https://wa.me/919021072590?text=${emiMsg}`;
+        }
+
+        updateEmi();
+    </script>
+</body>
+</html>
